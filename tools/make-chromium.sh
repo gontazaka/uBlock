@@ -16,8 +16,8 @@ bash ./tools/copy-common-files.sh $DES
 
 # Chromium-specific
 echo "*** uBlock🦆.chromium: Copying chromium-specific files"
-cp -l platform/chromium/*.js   $DES/js/
-cp -l platform/chromium/*.html $DES/
+cp -lf platform/chromium/*.js   $DES/js/
+cp -lf platform/chromium/*.html $DES/
 cp    platform/chromium/*.json $DES/
 
 # Chrome store-specific

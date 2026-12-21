@@ -17,7 +17,7 @@ bash ./tools/copy-common-files.sh $DES
 # Firefox-specific
 echo "*** uBlock🦆.firefox: Copying firefox-specific files"
 cp    platform/firefox/*.json $DES/
-cp -l platform/firefox/*.js   $DES/js/
+cp -lf platform/firefox/*.js   $DES/js/
 
 # Firefox store-specific
 cp -Rl $DES/_locales/nb       $DES/_locales/no
