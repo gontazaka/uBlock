@@ -1957,7 +1957,7 @@ dom.on(document, 'keydown', ev => {
         setTimeout(() => {
             ev.target.classList.remove(className);
         }, 300);
-    }
+    };
 
     // Restore position of entry tools dialog
     vAPI.localStorage.removeItem('loggerUI.entryTools');

@@ -1180,7 +1180,7 @@ function injectPP(fctxt, pageStore, responseHeaders) {
 
 function foilLargeMediaElement(details, fctxt, pageStore) {
     if ( details.fromCache === true ) { return; }
-    if ( vAPI.connection.isNarrow() === false) { return };
+    if ( vAPI.connection.isNarrow() === false ) { return; }
 
     onDemandHeaders.setHeaders(details.responseHeaders);
 
